@@ -1,6 +1,6 @@
 {
   "name": "dsh-aftersales-followup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "售后回访与流失预警 — 导入客户与最近交易日期，按行业复购周期标记即将沉默/已沉默/高危流失，生成每日该回访谁清单与话术建议，记录结果并调整下次优先级。只提醒，不自动外呼。",
   "author": "liuhange789",
   "license": "MIT",
