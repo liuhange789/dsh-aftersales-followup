@@ -1,0 +1,66 @@
+{
+  "name": "dsh-aftersales-followup",
+  "version": "1.0.0",
+  "description": "售后回访与流失预警 — 导入客户与最近交易日期，按行业复购周期标记即将沉默/已沉默/高危流失，生成每日该回访谁清单与话术建议，记录结果并调整下次优先级。只提醒，不自动外呼。",
+  "author": "liuhange789",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuhange789/dsh-aftersales-followup.git"
+  },
+  "homepage": "https://github.com/liuhange789/dsh-aftersales-followup",
+  "bugs": {
+    "url": "https://github.com/liuhange789/dsh-aftersales-followup/issues"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/**/*.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh",
+    "aftersales",
+    "followup",
+    "customer-retention",
+    "churn",
+    "crm",
+    "本地",
+    "回访",
+    "售后",
+    "客户流失",
+    "复购",
+    "话术"
+  ]
+}

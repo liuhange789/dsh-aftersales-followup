@@ -1,0 +1,4 @@
+# Cordis Framework Patch Declaration for dsh-aftersales-followup
+- insert:
+    - id: "dsh-aftersales-followup"
+      name: "dsh-aftersales-followup"
